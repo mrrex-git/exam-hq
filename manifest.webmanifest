@@ -1,0 +1,9 @@
+{
+  "name": "Exam HQ \u2014 December 2026",
+  "short_name": "Exam HQ",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0b16",
+  "theme_color": "#100d1d",
+  "description": "Personal exam planner and preparation tracker for December 2026."
+}
