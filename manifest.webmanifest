@@ -3,7 +3,7 @@
   "short_name": "Exam HQ",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0d0b16",
-  "theme_color": "#100d1d",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "description": "Personal exam planner and preparation tracker for December 2026."
 }
